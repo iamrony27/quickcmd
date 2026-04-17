@@ -1,5 +1,4 @@
-📦 Release Notes (If you are creating a "Release" on GitHub)
-If you are uploading the .deb file to the "Releases" page so people can download it, you can use this text for the release description:
+
 
 Quick CMD v1.1.0 — Initial Release
 
