@@ -1,0 +1,630 @@
+/*
+ * Quick CMD — GTK4 + Adwaita CSS Theme  v2.0.0
+ * Modern dark theme with mint-green accents & smooth animations
+ *
+ * Color Palette:
+ *   Background ......  #0b0f14  (Deeper dark)
+ *   Surface .........  #12181f
+ *   Surface-2 .......  #1a222d
+ *   Border ..........  #2d3a4a
+ *   Accent ..........  #6ee7b7  (mint / emerald)
+ *   Text ............  #e6edf3
+ *   Text muted ......  #8899aa
+ *   Success .........  #4ade80
+ *   Warning .........  #fbbf24
+ *   Danger ..........  #f87171
+ *   Info ............  #60a5fa
+ */
+
+
+/* ━━━━━━━━━━━━━━━━━━━━  WINDOW  ━━━━━━━━━━━━━━━━━━━━ */
+
+.mc-window {
+    background-color: #0b0f14;
+}
+
+window {
+    background-color: #0b0f14;
+}
+
+/* Base style for all elements to ensure dark theme */
+* {
+    color: #e6edf3;
+    caret-color: #6ee7b7;
+    accent-color: #6ee7b7;
+}
+
+/* Force dark theme for all container elements */
+window,
+dialog,
+messagedialog,
+box,
+grid,
+flowbox,
+listbox,
+stack,
+notebook,
+scrolledwindow,
+viewport,
+treeview {
+    background-color: #0b0f14;
+}
+
+/* Override GTK default light backgrounds */
+scrolledwindow,
+viewport {
+    background-color: #0b0f14;
+}
+
+/* ━━━━━━━━━━━━━━━━━━  HEADER BAR  ━━━━━━━━━━━━━━━━━━ */
+
+.mc-header {
+    background: linear-gradient(to right, #141a23, #1a2232);
+    border-bottom: 1px solid #2d3a4a;
+    color: #e6edf3;
+}
+
+.mc-header-title {
+    color: #e6edf3;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.mc-header-subtitle {
+    color: #6b7f96;
+    font-size: 11px;
+}
+
+headerbar.mc-header {
+    background: linear-gradient(to right, #141a23, #1a2232);
+}
+
+.mc-header-btn {
+    background: alpha(#6ee7b7, 0.08);
+    border: 1px solid #2d3a4a;
+    border-radius: 10px;
+    color: #8899aa;
+    padding: 4px 14px;
+    font-size: 12px;
+    min-height: 28px;
+    transition: all 250ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.mc-header-btn:hover {
+    background: #6ee7b7;
+    border-color: #6ee7b7;
+    color: #0b0f14;
+    box-shadow: 0 0 10px alpha(#6ee7b7, 0.3);
+}
+
+/* Window controls */
+windowcontrols button {
+    color: #6b7f96;
+    min-width: 24px;
+    min-height: 24px;
+    padding: 2px;
+}
+
+windowcontrols button:hover {
+    color: #e6edf3;
+    background: alpha(#6ee7b7, 0.12);
+    border-radius: 6px;
+}
+
+
+/* ━━━━━━━━━━━━━━━━  WELCOME CARD  ━━━━━━━━━━━━━━━━━ */
+
+.mc-welcome-card {
+    background: linear-gradient(135deg, #12181f 0%, #1a222d 100%);
+    border: 1px solid #2d3a4a;
+    border-radius: 18px;
+    padding: 24px 28px;
+    transition: all 350ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: 0 4px 24px alpha(black, 0.3);
+}
+
+.mc-welcome-card:hover {
+    border-color: alpha(#6ee7b7, 0.3);
+    box-shadow: 0 8px 32px alpha(black, 0.4);
+}
+
+/* OS Logo styling */
+.mc-os-logo {
+    border-radius: 8px;
+    padding: 4px;
+    background: alpha(white, 0.05);
+    transition: all 250ms ease;
+    max-width: 3em;
+    max-height: 3em;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.mc-os-logo:hover {
+    background: alpha(white, 0.1);
+    transform: scale(1.05);
+}
+
+/* Responsive logo sizing */
+@media (max-width: 1000px) {
+    .mc-os-logo {
+        max-width: 2.5em;
+        max-height: 2.5em;
+    }
+}
+
+@media (max-width: 800px) {
+    .mc-os-logo {
+        max-width: 2em;
+        max-height: 2em;
+    }
+}
+
+@media (max-width: 600px) {
+    .mc-os-logo {
+        max-width: 1.5em;
+        max-height: 1.5em;
+        padding: 2px;
+    }
+}
+
+
+/* ━━━━━━━━━━━━━━━━  SECTION TITLE  ━━━━━━━━━━━━━━━━━ */
+
+.mc-section-title {
+    padding-left: 4px;
+    padding-bottom: 4px;
+}
+
+
+/* ━━━━━━━━━━━━━━━━  FLOWBOX CHILD  ━━━━━━━━━━━━━━━━━ */
+
+flowbox>child {
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+flowbox>child:selected {
+    background: transparent;
+    outline: none;
+}
+
+
+/* ━━━━━━━━━━━━━━━━  ACTION CARDS  ━━━━━━━━━━━━━━━━━━ */
+
+.mc-card {
+    background: #12181f;
+    border: 1px solid #2d3a4a;
+    border-radius: 16px;
+    padding: 0;
+    min-width: 115px;
+    min-height: 95px;
+    transition: all 250ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: 0 2px 8px alpha(black, 0.2);
+}
+
+.mc-card:hover {
+    background: #1a222d;
+    box-shadow: 0 6px 20px alpha(black, 0.35);
+    margin-top: -2px;
+    margin-bottom: 2px;
+}
+
+.mc-card:active {
+    background: #243044;
+    margin-top: 0;
+    margin-bottom: 0;
+    box-shadow: 0 2px 8px alpha(black, 0.25);
+}
+
+/* ── Animation for status dot ───────────────────── */
+@keyframes pulse-status {
+    0% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1.0;
+        transform: scale(1.1);
+    }
+
+    100% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+}
+
+.mc-status-pulse {
+    animation: pulse-status 1.5s infinite ease-in-out;
+}
+
+/* ── Category accent colors on hover ────────────── */
+
+.mc-card-system:hover {
+    border-color: #6ee7b7;
+    box-shadow: 0 6px 20px alpha(#6ee7b7, 0.1);
+}
+
+.mc-card-power:hover {
+    border-color: #fbbf24;
+    box-shadow: 0 6px 20px alpha(#fbbf24, 0.1);
+}
+
+.mc-card-info:hover {
+    border-color: #60a5fa;
+    box-shadow: 0 6px 20px alpha(#60a5fa, 0.1);
+}
+
+/* ── Card children ──────────────────────────────── */
+
+.mc-card-title {
+    color: #e6edf3;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.mc-card-desc {
+    color: #5c6b7d;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+
+/* ━━━━━━━━━━━━━━━  OUTPUT AREA  ━━━━━━━━━━━━━━━━━━━ */
+
+.mc-output-frame {
+    background: #06090c;
+    border: 1px solid #2d3a4a;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px alpha(black, 0.25);
+}
+
+.mc-output-header {
+    background: #0b0f14;
+    border-bottom: 1px solid #2d3a4a;
+    border-radius: 16px 16px 0 0;
+}
+
+.mc-output-label {
+    color: #6b7f96;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.mc-output-scroll {
+    border-radius: 0 0 16px 16px;
+}
+
+/* ── Terminal text view ─────────────────────────── */
+
+.mc-terminal {
+    font-family: "JetBrains Mono", "Fira Code", "Source Code Pro",
+        "Ubuntu Mono", "Noto Mono", monospace;
+    font-size: 12px;
+    color: #c9d1d9;
+    background: #06090c;
+}
+
+.mc-terminal text {
+    color: #c9d1d9;
+    background: #06090c;
+}
+
+/* ── Terminal action buttons ────────────────────── */
+.mc-clear-btn {
+    background: #a3940b;
+    border: 2px solid #324e75;
+    border-radius: 10px;
+    color: #e2e8f0;
+    padding: 2px 16px;
+    font-size: 11px;
+    font-weight: 700;
+    min-height: 28px;
+    transition: all 250ms ease;
+}
+
+.mc-clear-btn:hover {
+    background: #334155;
+    border-color: #475569;
+    color: #ffffff;
+    box-shadow: 0 0 12px alpha(#334155, 0.4);
+}
+
+.mc-clear-btn:disabled {
+    opacity: 0.4;
+}
+
+.mc-cancel-btn {
+    background: #7f1d1d;
+    border: 1px solid #991b1b;
+    border-radius: 10px;
+    color: #fca5a5;
+    padding: 2px 16px;
+    font-size: 11px;
+    font-weight: 700;
+    min-height: 28px;
+    transition: all 250ms ease;
+}
+
+.mc-cancel-btn:hover {
+    background: #b91c1c;
+    border-color: #ef4444;
+    color: #ffffff;
+    box-shadow: 0 0 12px alpha(#ef4444, 0.4);
+}
+
+.mc-cancel-btn:disabled {
+    opacity: 0.4;
+}
+
+.mc-force-btn {
+    background: #c43205;
+    border: 1px solid #92400e;
+    border-radius: 10px;
+    color: #fcd34d;
+    padding: 2px 16px;
+    font-size: 11px;
+    font-weight: 700;
+    min-height: 28px;
+    transition: all 250ms ease;
+}
+
+.mc-force-btn:hover {
+    background: #b45309;
+    border-color: #f59e0b;
+    color: #ffffff;
+    box-shadow: 0 0 12px alpha(#f59e0b, 0.4);
+}
+
+.mc-force-btn:disabled {
+    opacity: 0.4;
+}
+
+
+
+
+
+/* ━━━━━━━━━━━━━━━  SCROLLBARS  ━━━━━━━━━━━━━━━━━━━━ */
+
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background: #2d3a4a;
+    border-radius: 6px;
+    min-width: 6px;
+    min-height: 6px;
+}
+
+scrollbar slider:hover {
+    background: #3d4e62;
+}
+
+/* ━━━━━━━━━━━━━━━━  TOOLTIPS  ━━━━━━━━━━━━━━━━━━━━━ */
+
+tooltip {
+    background: #1c2840;
+    border: 1px solid #2d3a4a;
+    border-radius: 10px;
+    color: #c9d1d9;
+    font-size: 12px;
+    padding: 6px 10px;
+}
+
+/* Additional dark theme overrides */
+popover,
+menu,
+menubar {
+    background-color: #161b22;
+    border: 1px solid #2d3a4a;
+}
+
+popover *,
+menu *,
+menubar * {
+    background-color: transparent;
+    color: #e6edf3;
+}
+
+combobox window {
+    background-color: #161b22;
+}
+
+notebook tab {
+    background-color: #1c2840;
+}
+
+notebook tab:checked {
+    background-color: #2d3a4a;
+}
+
+/* ━━━━━━━━━━━━━━━━  DIALOGS  ━━━━━━━━━━━━━━━━━━━━━━ */
+
+messagedialog,
+dialog {
+    background: #12181f;
+}
+
+messagedialog .dialog-action-area button,
+dialog .dialog-action-area button {
+    background: #1a222d;
+    border: 1px solid #2d3a4a;
+    border-radius: 10px;
+    color: #c9d1d9;
+    padding: 6px 16px;
+    min-height: 30px;
+    transition: all 200ms ease;
+}
+
+messagedialog .dialog-action-area button:hover {
+    background: #243044;
+    border-color: #6ee7b7;
+}
+
+/* ━━━━━━━━━━━━━━━━  ABOUT DIALOG  ━━━━━━━━━━━━━━━━━ */
+
+.aboutdialog,
+window.about {
+    background: #161b22;
+}
+
+.aboutdialog label,
+.aboutdialog .license-text {
+    color: #c9d1d9;
+}
+
+.aboutdialog link:link {
+    color: #6ee7b7;
+}
+
+
+/* ━━━━━━━━━━━━━━━━  UNINSTALLER  ━━━━━━━━━━━━━━━━━━ */
+
+.mc-uninstaller-list {
+    background: #0b0f14;
+    border: 1px solid #2d3a4a;
+    border-radius: 12px;
+}
+
+.mc-uninstaller-list>row,
+.mc-uninstaller-row {
+    background: #12181f;
+    border-bottom: 1px solid #2d3a4a;
+    transition: background 200ms ease;
+    padding: 0;
+    margin: 0;
+}
+
+.mc-uninstaller-list>row:hover,
+.mc-uninstaller-row:hover {
+    background: #1a222d;
+}
+
+.mc-uninstaller-name {
+    color: #e6edf3;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.mc-uninstaller-pkg {
+    color: #8899aa;
+    font-size: 11px;
+}
+
+.mc-uninstall-btn {
+    background: transparent;
+    border: 1px solid #3a2020;
+    border-radius: 8px;
+    color: #f87171;
+    padding: 4px 14px;
+    font-size: 12px;
+    transition: all 250ms ease;
+}
+
+.mc-uninstall-btn:hover {
+    background: alpha(#f87171, 0.12);
+    border-color: #f87171;
+}
+
+
+/* ━━━━━━━━━━━━━━━  ANIMATIONS  ━━━━━━━━━━━━━━━━━━━ */
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 0 0 0 0 alpha(#6ee7b7, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 8px alpha(#6ee7b7, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 alpha(#6ee7b7, 0);
+    }
+}
+
+
+
+
+/* ━━━━━━━━━━━━━━━  NAVIGATION  ━━━━━━━━━━━━━━━━━━ */
+
+.navigation-sidebar {
+    background: #0b0f14;
+}
+
+.navigation-sidebar row {
+    color: #8899aa;
+    border-radius: 10px;
+    margin: 2px 6px;
+    transition: all 200ms ease;
+}
+
+.navigation-sidebar row:hover {
+    background: alpha(#6ee7b7, 0.08);
+    color: #e6edf3;
+}
+
+.navigation-sidebar row:selected {
+    background: alpha(#6ee7b7, 0.15);
+    color: #6ee7b7;
+}
+
+/* ━━━━━━━━━━━━━━━━━  FORCE DARK THEME  ━━━━━━━━━━━━━━━━━━━━ */
+
+/* Force dark backgrounds for all input elements */
+entry,
+spinbutton,
+textview,
+searchentry,
+combobox entry {
+    background-color: #161b22 !important;
+    color: #e6edf3 !important;
+    border: 1px solid #2d3a4a !important;
+    border-radius: 8px !important;
+}
+
+entry:focus,
+spinbutton:focus,
+textview:focus,
+searchentry:focus {
+    border-color: #6ee7b7 !important;
+    box-shadow: 0 0 0 2px alpha(#6ee7b7, 0.15) !important;
+}
+
+/* Ensure all labels and text are dark */
+label,
+button label,
+entry label,
+headerbar label {
+    color: #e6edf3 !important;
+    background-color: transparent !important;
+}
+
+/* Override GTK default light backgrounds */
+GtkLabel,
+GtkEntry,
+GtkTextView,
+GtkButton,
+GtkWindow {
+    background-color: #0f1419 !important;
+    color: #e6edf3 !important;
+}
+
+/* Force dark theme for all GTK widgets */
+* {
+    -gtk-secondary-caret-color: #6ee7b7;
+}
+
+/* Ensure selection colors are visible on dark background */
+selection,
+textview selection,
+entry selection {
+    background-color: alpha(#6ee7b7, 0.3) !important;
+    color: #e6edf3 !important;
+}

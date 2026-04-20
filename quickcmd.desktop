@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Quick CMD
+GenericName=System Toolkit
+Comment=Modern one-click system management for Linux Mint
+Exec=quickcmd
+Icon=quickcmd
+Terminal=false
+Type=Application
+Categories=System;Settings;PackageManager;
+Keywords=update;upgrade;shutdown;restart;system;package;clean;
+StartupNotify=true
